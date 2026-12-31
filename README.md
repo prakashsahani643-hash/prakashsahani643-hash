@@ -1,6 +1,6 @@
 # Hi, I'm Prakash Sahani
 
-I'm a third-year Bachelor of Computer Applications (BCA) student. I build small tools for everyday tasks, from planning class attendance to tracking expenses. I use this space to share my coursework and the projects I build along the way.
+I'm a second-year Bachelor of Computer Applications (BCA) student. I build small tools for everyday tasks, from planning class attendance to tracking expenses. I use this space to share my coursework and the projects I build along the way.
 
 ## Selected projects
 
