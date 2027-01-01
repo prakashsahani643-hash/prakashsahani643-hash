@@ -1,4 +1,4 @@
-## My All Repos
+## Projects by Language
 
 ### [⚙️ C](https://github.com/prakashsahani643-hash/c-programming-lab)
 
