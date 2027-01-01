@@ -1,7 +1,7 @@
-## [C Projects](https://github.com/prakashsahani643-hash/c-programming-lab)
+<div align="center">
 
-## [Python Projects](https://github.com/prakashsahani643-hash/python-programming-lab)
+### 🎮 Pick a project collection
 
-## [Web-Tech Projects](https://github.com/prakashsahani643-hash/web-tech)
+**[⚙️ C](https://github.com/prakashsahani643-hash/c-programming-lab)**　·　**[🐍 Python](https://github.com/prakashsahani643-hash/python-programming-lab)**　·　**[🌐 Web Tech](https://github.com/prakashsahani643-hash/web-tech)**　·　**[☕ Java](https://github.com/prakashsahani643-hash/java-programming-lab)**
 
-## [Java Projects](https://github.com/prakashsahani643-hash/java-programming-lab)
+</div>
